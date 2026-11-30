@@ -676,3 +676,45 @@ footer a {
     font-weight: 700;
     flex-shrink: 0;
 }
+/* EDUCATION SECTION */
+
+.education-section {
+    background: var(--bg-secondary);
+}
+
+.education-section .projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.education-section .project-card {
+    padding: 30px;
+    transition: transform 0.3s ease;
+}
+
+.education-section .project-card:hover {
+    transform: translateY(-5px);
+}
+
+.education-section .project-card h3 {
+    font-size: 20px;
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+.education-section .project-card p {
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+    .education-section .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .education-section .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
