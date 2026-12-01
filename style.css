@@ -2013,3 +2013,35 @@ img {
     content: none !important;
     display: none !important;
 }
+/* REDUCE SPACE BETWEEN SECTIONS */
+section.section {
+    padding-top: 60px !important;
+    padding-bottom: 60px !important;
+}
+
+/* SECTION HEADING SPACING */
+.section-heading {
+    margin-bottom: 30px !important;
+}
+
+/* ABOUT SECTION SPACING */
+.about-section .about-main {
+    margin-top: 20px !important;
+    margin-bottom: 25px !important;
+}
+
+.about-details {
+    margin-top: 25px !important;
+}
+
+/* MOBILE SECTION SPACING */
+@media (max-width: 600px) {
+    section.section {
+        padding-top: 45px !important;
+        padding-bottom: 45px !important;
+    }
+
+    .section-heading {
+        margin-bottom: 22px !important;
+    }
+}
