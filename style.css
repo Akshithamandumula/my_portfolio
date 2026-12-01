@@ -2045,3 +2045,40 @@ section.section {
         margin-bottom: 22px !important;
     }
 }
+/* SIMPLE HEADER - NAME + RESUME ONLY */
+header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* KEEP RESUME VISIBLE ON ALL DEVICES */
+.nav-resume {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* MOBILE HEADER */
+@media (max-width: 600px) {
+    header {
+        padding: 15px 20px !important;
+    }
+
+    header .logo {
+        font-size: 17px !important;
+    }
+
+    header .logo-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .nav-resume {
+        padding: 10px 14px !important;
+        font-size: 13px !important;
+    }
+}
